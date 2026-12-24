@@ -1,0 +1,64 @@
+GET
+
+/api/v1/models
+
+
+POST
+
+/api/v1/chat
+
+
+POST
+
+/api/v1/models/load
+
+
+POST
+
+/api/v1/models/download
+
+
+GET
+
+/api/v1/models/download/status/:job_id
+
+---------------------------------------
+2026-12-24 17:25:16 [DEBUG]
+ Received request: GET to /
+2026-12-24 17:25:16 [ERROR]
+ Unexpected endpoint or method. (GET /). Returning 200 anyway
+2026-12-24 17:25:16 [DEBUG]
+ Received request: GET to /favicon.ico
+2026-12-24 17:25:16 [ERROR]
+ Unexpected endpoint or method. (GET /favicon.ico). Returning 200 anyway
+2026-12-24 17:25:23 [DEBUG]
+ Received request: POST to /api/chat with body  {
+  "model": "qwen3.6-4b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "하"
+    }
+  ],
+  "stream": true
+}
+2026-12-24 17:25:23 [ERROR]
+ Unexpected endpoint or method. (POST /api/chat). Returning 200 anyway
+2026-12-24 17:25:28 [DEBUG]
+ Received request: POST to /api/chat with body  {
+  "model": "qwen3.6-4b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "하"
+    },
+    {
+      "role": "user",
+      "content": "현재 상태 알려줘"
+    }
+  ],
+  "stream": true
+}
+2026-12-24 17:25:28 [ERROR]
+ Unexpected endpoint or method. (POST /api/chat). Returning 200 anyway
+
